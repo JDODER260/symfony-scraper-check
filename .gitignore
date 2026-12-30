@@ -1,0 +1,9 @@
+vendor/
+composer.lock
+.phpunit.cache/
+*.log
+.env
+addresses.bin*
+*.part
+*.counts/
+composer.local.*
